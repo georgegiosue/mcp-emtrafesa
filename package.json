@@ -57,7 +57,7 @@
     "@modelcontextprotocol/client": "2.4.0",
     "@types/bun": "1.4.5",
     "husky": "9.1.7",
-    "wrangler": "4.167.0"
+    "wrangler": "4.169.1"
   },
   "peerDependencies": {
     "typescript": "5.8.3"
