@@ -207,6 +207,12 @@ To add a new MCP tool:
 
 No comments in source files. Names and structure carry the intent; anything that genuinely needs explaining (upstream quirks, protocol-era behavior) is documented here instead.
 
+## Releases
+
+`.github/workflows/release.yml` runs release-please on every push to `master`. It keeps a release PR open with the next version and `CHANGELOG.md`, derived from the commit types: `fix:` is a patch, `feat:` a minor, `!` or `BREAKING CHANGE` a major; other types release nothing on their own. Merging that PR creates the tag and the GitHub release and publishes to npm. Do not bump the version or run `npm publish` by hand.
+
+Publishing uses npm trusted publishing (OIDC), so there is no npm token. npm matches the workflow by filename: renaming `release.yml` breaks it until the trusted publisher on npmjs.com is updated.
+
 ## Server name and version
 
 `src/index.ts` imports `name` and `version` straight from `package.json`. `bun build` inlines them into the bundle and tree-shakes the rest of the manifest away, so there is no runtime filesystem lookup. This requires `resolveJsonModule` plus `package.json` in the `include` list of both tsconfigs (`composite: true` demands every file be listed).

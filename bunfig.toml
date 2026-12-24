@@ -1,2 +1,2 @@
 [fmt]
-ignorePatterns = ["tests/fixtures/"]
+ignorePatterns = ["CHANGELOG.md", "tests/fixtures/"]
