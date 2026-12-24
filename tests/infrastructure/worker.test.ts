@@ -81,7 +81,7 @@ describe("Cloudflare Worker entry", () => {
     mockFetch(loadText("GetSucursales.json"));
 
     const result = await rpc<{
-      structuredContent: { terminals: { name: string }[] };
+      structuredContent: { terminals: { name: string; address: string }[] };
     }>({
       jsonrpc: "2.0",
       id: 3,

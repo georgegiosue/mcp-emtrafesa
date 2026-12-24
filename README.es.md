@@ -39,15 +39,15 @@ claude mcp add --transport http emtrafesa https://mcp-emtrafesa.georgegiosue.dev
 
 ## Herramientas
 
-| Herramienta | Qué hace | Recibe |
-|-------------|----------|--------|
-| `get-terminals` | Todas las terminales de Emtrafesa en Perú | — |
-| `get-arrival-terminals` | A dónde puedes viajar desde una ciudad | `from` |
-| `get-departure-schedules` | Salidas entre dos ciudades | `from`, `to`, `date?` |
-| `get-available-seats` | Qué asientos quedan libres en una salida | `from`, `to`, `scheduleId` |
-| `get-latest-purchased-tickets` | Tus compras | `DNI`, `email` |
-| `get-ticket-pdf` | Un boleto en PDF | `ticketCode` |
-| `get-frequently-asked-questions` | Equipaje, menores, adultos mayores, reglas | — |
+| Herramienta                      | Qué hace                                   | Recibe                     |
+| -------------------------------- | ------------------------------------------ | -------------------------- |
+| `get-terminals`                  | Todas las terminales de Emtrafesa en Perú  | —                          |
+| `get-arrival-terminals`          | A dónde puedes viajar desde una ciudad     | `from`                     |
+| `get-departure-schedules`        | Salidas entre dos ciudades                 | `from`, `to`, `date?`      |
+| `get-available-seats`            | Qué asientos quedan libres en una salida   | `from`, `to`, `scheduleId` |
+| `get-latest-purchased-tickets`   | Tus compras                                | `DNI`, `email`             |
+| `get-ticket-pdf`                 | Un boleto en PDF                           | `ticketCode`               |
+| `get-frequently-asked-questions` | Equipaje, menores, adultos mayores, reglas | —                          |
 
 Cada campo que devuelven las herramientas se describe a sí mismo, así que Claude sabe qué está leyendo sin que tengas que explicarle nada. Pídele las cosas por nombre de ciudad; si no dices fecha, usa hoy en Perú.
 

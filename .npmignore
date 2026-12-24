@@ -7,7 +7,7 @@ src/
 node_modules/
 *.tgz
 .husky/
-biome.json
+bunfig.toml
 tsconfig*.json
 
 # Cloudflare Workers deployment

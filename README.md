@@ -39,15 +39,15 @@ claude mcp add --transport http emtrafesa https://mcp-emtrafesa.georgegiosue.dev
 
 ## Tools
 
-| Tool | Does | Takes |
-|------|------|-------|
-| `get-terminals` | Every Emtrafesa terminal in Peru | — |
-| `get-arrival-terminals` | Where you can travel to from a city | `from` |
-| `get-departure-schedules` | Departures between two cities | `from`, `to`, `date?` |
-| `get-available-seats` | Which seats are free on one departure | `from`, `to`, `scheduleId` |
-| `get-latest-purchased-tickets` | Your purchases | `DNI`, `email` |
-| `get-ticket-pdf` | One ticket as a PDF | `ticketCode` |
-| `get-frequently-asked-questions` | Luggage, minors, seniors, service rules | — |
+| Tool                             | Does                                    | Takes                      |
+| -------------------------------- | --------------------------------------- | -------------------------- |
+| `get-terminals`                  | Every Emtrafesa terminal in Peru        | —                          |
+| `get-arrival-terminals`          | Where you can travel to from a city     | `from`                     |
+| `get-departure-schedules`        | Departures between two cities           | `from`, `to`, `date?`      |
+| `get-available-seats`            | Which seats are free on one departure   | `from`, `to`, `scheduleId` |
+| `get-latest-purchased-tickets`   | Your purchases                          | `DNI`, `email`             |
+| `get-ticket-pdf`                 | One ticket as a PDF                     | `ticketCode`               |
+| `get-frequently-asked-questions` | Luggage, minors, seniors, service rules | —                          |
 
 Every field a tool returns describes itself, so Claude knows what it is reading without you explaining anything. Ask by city name; leave the date out and it means today in Peru.
 
